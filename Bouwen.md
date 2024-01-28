@@ -30,7 +30,8 @@ query MyQuery {
 
 Om de cms contentfull te koppelen met mijn framework moet ik gebruik maken met api keys. Dit zorgt namelijk voor de connectie. Om dit te doen moet ik een plugin toevoegen. Hoe dit moet staat allemaal uitgelegd in de gatsby documentatie gelukkig. 
 
-```js       resolve: `gatsby-source-contentful`,
+``` js       
+resolve: `gatsby-source-contentful`,
       options: {
         spaceId: process.env.CONTENTFUL_SPACE_ID,
         accessToken: process.env.CONTENTFUL_ACCESS_TOKEN,
