@@ -1,3 +1,5 @@
+## Gatsby
+
 Mijn eerste stap was erachter halen hoe ik de framework gatsby kon downloaden op mijn computer. Gelukkig stond alles gedocumenteert in de gatsby website.
 
 Eerst moest ik npm installeren en vervolgens gatsby
@@ -11,3 +13,5 @@ Er wordt om een ​​sitetitel en de naam van de projectmap gevraagd. De aanwij
 Zodra alles is gedownload, zag ik een bericht met instructies om naar uw site te navigeren en deze lokaal uit te voeren.
 De CLI heeft de site gemaakt als een nieuwe map met de naam die u in stap 1 hebt gekozen.
 
+## Contentfull
+Wat betreft contentfull hoefde ik niks te downloaden. Ik had alleen een account moeten maken wat ik kon doen via guthub. In contentfull maakte ik vervolgens alle data assets aan die ik daarna ga aanroepen in gatsby.
