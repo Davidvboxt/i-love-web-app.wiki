@@ -15,3 +15,6 @@ De CLI heeft de site gemaakt als een nieuwe map met de naam die u in stap 1 hebt
 
 ## Contentfull
 Wat betreft contentfull hoefde ik niks te downloaden. Ik had alleen een account moeten maken wat ik kon doen via guthub. In contentfull maakte ik vervolgens alle data assets aan die ik daarna ga aanroepen in gatsby.
+
+<img width="835" alt="image" src="https://github.com/Davidvboxt/i-love-web-app/assets/112856021/e8dc53e7-b566-4dcd-838c-d80ff81b9c77">
+
